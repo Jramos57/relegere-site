@@ -1,0 +1,15 @@
+:root { color-scheme: light dark; --ink: #1c1b19; --soft: #5f5a52; --paper: #faf8f4; --rule: #e2ddd3; --link: #7a3b12; }
+@media (prefers-color-scheme: dark) { :root { --ink: #ece8e0; --soft: #a59f94; --paper: #161513; --rule: #2e2b27; --link: #e0a673; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 ui-serif, "New York", Georgia, serif; -webkit-text-size-adjust: 100%; }
+main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.25rem; }
+h2 { font-size: 1.2rem; margin: 2.25rem 0 0.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: 0.5rem; }
+a { color: var(--link); }
+.date, .crumb { color: var(--soft); font: 0.85rem/1.4 ui-sans-serif, -apple-system, system-ui, sans-serif; }
+.crumb { margin-bottom: 1.5rem; }
+.crumb a { color: inherit; }
+.date { margin-bottom: 1.75rem; }
